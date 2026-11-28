@@ -4,8 +4,7 @@ A simple, clean web app for keeping track of job and internship applications in 
 
 **Live demo:** [job-tracker-eta-coral.vercel.app](https://job-tracker-eta-coral.vercel.app/)
 
-<!-- Add a screenshot: save it as screenshot.png in the repo root, then uncomment the next line -->
-<!-- ![Job Tracker screenshot](screenshot.png) -->
+![Job Tracker screenshot](screenshot.png)
 
 ## Features
 
