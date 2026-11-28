@@ -111,6 +111,9 @@ export default function App() {
               <strong>{job.company}</strong>
               <span>{job.role}</span>
               <small>Applied on {job.date}</small>
+              {job.link && (
+  <a href={job.link} target="_blank" rel="noreferrer">View posting</a>
+)}
             </div>
             <select
               aria-label={`Status for ${job.company}`}
